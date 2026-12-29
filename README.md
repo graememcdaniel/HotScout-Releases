@@ -1,10 +1,10 @@
 # HotScout Releases
 
-Latest Vision-App version: **2026.12.29.0232**
+Latest Vision-App version: **2026.12.29.1816**
 
-- Commit: `0a807a2`
-- Built at: `2026-12-29T02:32:48Z`
-- SHA-256: `8ed085baa104ccc6910d1e9222e33c516861dda1f204eb93eea104f132681125`
+- Commit: `80c4563`
+- Built at: `2026-12-29T18:16:49Z`
+- SHA-256: `87d24ae5fc27541b52d1ee6ae44edb74c25de7378c16dbd1dd6ca5a0ac3d7410`
 
 ## Download
 
