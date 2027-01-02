@@ -1,8 +1,8 @@
 {
-  "version": "2027.01.01.2217",
-  "sha256": "a27fcae7462ef6e4a00d852e8bc3b00e37200545254f2488820ec91140b7228b",
-  "size": 857335,
-  "commit": "d6f597f",
-  "built_at": "2027-01-01T22:17:05Z",
+  "version": "2027.01.02.1517",
+  "sha256": "609e5e98c86bc89a21b7cf8c9e006d0de8b8178356ac19e7fcec3d7057426e82",
+  "size": 906610,
+  "commit": "c521ec8",
+  "built_at": "2027-01-02T15:17:51Z",
   "download_url": "https://raw.githubusercontent.com/graememcdaniel/HotScout-Releases/main/Vision-App.zip"
 }
